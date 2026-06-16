@@ -1,0 +1,26 @@
+dockerhubUsername: ayrus21
+
+services:
+  product:
+    name: product-service
+    image: shopeasy-product
+    port: 5001
+    replicas: 2
+
+  cart:
+    name: cart-service
+    image: shopeasy-cart
+    port: 5002
+    replicas: 2
+
+  payment:
+    name: payment-service
+    image: shopeasy-payment
+    port: 5003
+    replicas: 2
+
+  order:
+    name: order-service
+    image: shopeasy-order
+    port: 5004
+    replicas: 2
